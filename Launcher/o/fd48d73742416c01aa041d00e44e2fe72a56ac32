@@ -1,0 +1,33 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = %fancymenu:universal_layout%
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1797031633134
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  universal_layout_whitelist = net.minecraft.class_429;net.minecraft.client.gui.screens.options.OptionsScreen;net.minecraft.class_4189;net.minecraft.client.gui.screens.options.AccessibilityOptionsScreen;net.minecraft.class_404;net.minecraft.client.gui.screens.options.ChatOptionsScreen;net.minecraft.class_9246;net.minecraft.client.gui.screens.options.FontOptionsScreen;net.minecraft.class_426;net.minecraft.client.gui.screens.options.LanguageSelectScreen;net.minecraft.class_4288;net.minecraft.client.gui.screens.options.MouseSettingsScreen;net.minecraft.class_6777;net.minecraft.client.gui.screens.options.OnlineOptionsScreen;net.minecraft.class_440;net.minecraft.client.gui.screens.options.SkinCustomizationScreen;net.minecraft.class_443;net.minecraft.client.gui.screens.options.SoundOptionsScreen;net.minecraft.class_446;net.minecraft.client.gui.screens.options.VideoSettingsScreen;net.minecraft.class_458;net.minecraft.client.gui.screens.options.controls.ControlsScreen;net.minecraft.class_6599;net.minecraft.client.gui.screens.options.controls.KeyBindsScreen;net.minecraft.class_5375;net.minecraft.client.gui.screens.packs.PackSelectionScreen;net.minecraft.class_8219;net.minecraft.client.gui.screens.CreditsAndAttributionScreen;net.minecraft.class_7944;net.minecraft.client.gui.screens.telemetry.TelemetryInfoScreen;net.caffeinemc.mods.sodium.client.gui.VideoSettingsScreen;
+  [loading_requirement_container_meta:df_in_world] = [groups:][instances:df_world;]
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if][req_id:df_world] = 
+}
+
+menu_background {
+  instance_identifier = df_background_world
+  background_type = video
+  source = [source:local]/config/fancymenu/assets/darkfest/background_menus.mp4
+  loop = true
+  volume = 0.35
+  sound_source = master
+  parallax = true
+  parallax_intensity_x = 0.01
+  parallax_intensity_y = 0.01
+  invert_parallax = true
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}

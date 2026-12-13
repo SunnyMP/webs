@@ -1,0 +1,129 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = level_loading_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1797031633133
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+customization {
+  action = setscale
+  scale = 3.0
+}
+
+customization {
+  action = autoscale
+  basewidth = 1280
+  baseheight = 720
+}
+
+menu_background {
+  instance_identifier = df_still
+  background_type = image
+  image_path = [source:local]/config/fancymenu/assets/darkfest/still_menus.jpg
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = image
+  instance_identifier = df_torta
+  source = [source:local]/config/fancymenu/assets/darkfest/torta.apng
+  anchor_point = mid-left
+  x = 22
+  y = -110
+  width = 40
+  height = 40
+}
+
+element {
+  element_type = image
+  instance_identifier = df_h_entrando
+  source = [source:local]/config/fancymenu/assets/darkfest/h_entrando.png
+  anchor_point = mid-left
+  x = 18
+  y = -62
+  width = 205
+  height = 23
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = df_terrain
+  source = {"placeholder":"vanillabuttonlabel","values":{"locator":"level_loading_screen:downloading_terrain_text"}}
+  source_mode = direct
+  case_mode = upper
+  parse_markdown = false
+  auto_line_wrapping = false
+  scale = 1.5
+  markdown_style_text_color = #FFE6F2
+  markdown_style_text_shadow = true
+  anchor_point = mid-left
+  x = 24
+  y = -34
+  width = 300
+  height = 18
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = df_progress
+  anchor_point = mid-left
+  x = 24
+  y = -12
+  width = 160
+  height = 3
+  bar_texture = [source:local]/config/fancymenu/assets/darkfest/bar_fill.png
+  bar_nine_slice = false
+  background_texture = [source:local]/config/fancymenu/assets/darkfest/bar_bg.png
+  background_nine_slice = false
+  direction = right
+  value_mode = percentage
+  progress_source = {"placeholder":"world_load_progress"}
+  smooth_filling_animation = true
+  progress_for_element_anchor = false
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = df_percent
+  source = {"placeholder":"world_load_progress"} %
+  source_mode = direct
+  case_mode = upper
+  parse_markdown = false
+  auto_line_wrapping = false
+  scale = 1.0
+  markdown_style_text_color = #FFD678
+  markdown_style_text_shadow = true
+  anchor_point = mid-left
+  x = 190
+  y = -16
+  width = 60
+  height = 14
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = chunks
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = progress_bar
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = downloading_terrain_text
+  is_hidden = true
+}

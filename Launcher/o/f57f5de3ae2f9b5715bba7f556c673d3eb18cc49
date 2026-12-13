@@ -1,0 +1,479 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = options_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1797031633115
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+customization {
+  action = setscale
+  scale = 3.0
+}
+
+customization {
+  action = autoscale
+  basewidth = 1280
+  baseheight = 720
+}
+
+element {
+  element_type = image
+  instance_identifier = df_h_ajustes
+  source = [source:local]/config/fancymenu/assets/darkfest/h_ajustes.png
+  anchor_point = top-left
+  x = 10
+  y = 10
+  width = 103
+  height = 28
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.2
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 34428
+  anchor_point = top-centered
+  x = -120
+  y = 46
+  width = 240
+  height = 19
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 34429
+  anchor_point = top-centered
+  x = -120
+  y = 46
+  width = 240
+  height = 19
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 34430
+  anchor_point = top-centered
+  x = -120
+  y = 46
+  width = 240
+  height = 19
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 34528
+  anchor_point = top-centered
+  x = -120
+  y = 46
+  width = 240
+  height = 19
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 34529
+  anchor_point = top-centered
+  x = -120
+  y = 46
+  width = 240
+  height = 19
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 34530
+  anchor_point = top-centered
+  x = -120
+  y = 46
+  width = 240
+  height = 19
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 34628
+  anchor_point = top-centered
+  x = -120
+  y = 46
+  width = 240
+  height = 19
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 34629
+  anchor_point = top-centered
+  x = -120
+  y = 46
+  width = 240
+  height = 19
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 34630
+  anchor_point = top-centered
+  x = -120
+  y = 46
+  width = 240
+  height = 19
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 34728
+  anchor_point = top-centered
+  x = -120
+  y = 46
+  width = 240
+  height = 19
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 34729
+  anchor_point = top-centered
+  x = -120
+  y = 46
+  width = 240
+  height = 19
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 34730
+  anchor_point = top-centered
+  x = -120
+  y = 46
+  width = 240
+  height = 19
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = fancymenu_options_options.sounds
+  anchor_point = mid-left
+  x = 22
+  y = -40
+  width = 69
+  height = 21
+  label =
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  clicksound = [source:local]/config/fancymenu/assets/darkfest/click.ogg
+  appearance_delay_seconds = 0.0
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  backgroundnormal = [source:local]/config/fancymenu/assets/darkfest/btn_o_sonido_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/darkfest/btn_o_sonido_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/darkfest/btn_o_sonido_normal.png
+  nine_slice_custom_background = false
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = fancymenu_options_options.video
+  anchor_point = mid-right
+  x = -98
+  y = -40
+  width = 88
+  height = 21
+  label =
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  clicksound = [source:local]/config/fancymenu/assets/darkfest/click.ogg
+  appearance_delay_seconds = 0.0
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  backgroundnormal = [source:local]/config/fancymenu/assets/darkfest/btn_o_graficos_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/darkfest/btn_o_graficos_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/darkfest/btn_o_graficos_normal.png
+  nine_slice_custom_background = false
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = fancymenu_options_options.controls
+  anchor_point = mid-left
+  x = 22
+  y = -14
+  width = 101
+  height = 21
+  label =
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  clicksound = [source:local]/config/fancymenu/assets/darkfest/click.ogg
+  appearance_delay_seconds = 0.0
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  backgroundnormal = [source:local]/config/fancymenu/assets/darkfest/btn_o_controles_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/darkfest/btn_o_controles_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/darkfest/btn_o_controles_normal.png
+  nine_slice_custom_background = false
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = fancymenu_options_options.skincustomisation
+  anchor_point = mid-right
+  x = -92
+  y = -14
+  width = 82
+  height = 21
+  label =
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  clicksound = [source:local]/config/fancymenu/assets/darkfest/click.ogg
+  appearance_delay_seconds = 0.0
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  backgroundnormal = [source:local]/config/fancymenu/assets/darkfest/btn_o_aspecto_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/darkfest/btn_o_aspecto_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/darkfest/btn_o_aspecto_normal.png
+  nine_slice_custom_background = false
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = fancymenu_options_options.chat
+  anchor_point = mid-left
+  x = 22
+  y = 12
+  width = 53
+  height = 21
+  label =
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  clicksound = [source:local]/config/fancymenu/assets/darkfest/click.ogg
+  appearance_delay_seconds = 0.0
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  backgroundnormal = [source:local]/config/fancymenu/assets/darkfest/btn_o_chat_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/darkfest/btn_o_chat_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/darkfest/btn_o_chat_normal.png
+  nine_slice_custom_background = false
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = fancymenu_options_options.language
+  anchor_point = mid-right
+  x = -76
+  y = 12
+  width = 66
+  height = 21
+  label =
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  clicksound = [source:local]/config/fancymenu/assets/darkfest/click.ogg
+  appearance_delay_seconds = 0.0
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  backgroundnormal = [source:local]/config/fancymenu/assets/darkfest/btn_o_idioma_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/darkfest/btn_o_idioma_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/darkfest/btn_o_idioma_normal.png
+  nine_slice_custom_background = false
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = fancymenu_options_options.resourcepack
+  anchor_point = mid-left
+  x = 22
+  y = 38
+  width = 91
+  height = 21
+  label =
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  clicksound = [source:local]/config/fancymenu/assets/darkfest/click.ogg
+  appearance_delay_seconds = 0.0
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  backgroundnormal = [source:local]/config/fancymenu/assets/darkfest/btn_o_texturas_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/darkfest/btn_o_texturas_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/darkfest/btn_o_texturas_normal.png
+  nine_slice_custom_background = false
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = fancymenu_options_options.accessibility
+  anchor_point = mid-right
+  x = -140
+  y = 38
+  width = 130
+  height = 21
+  label =
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  clicksound = [source:local]/config/fancymenu/assets/darkfest/click.ogg
+  appearance_delay_seconds = 0.0
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  backgroundnormal = [source:local]/config/fancymenu/assets/darkfest/btn_o_accesibilidad_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/darkfest/btn_o_accesibilidad_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/darkfest/btn_o_accesibilidad_normal.png
+  nine_slice_custom_background = false
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = fancymenu_options_gui.done
+  anchor_point = bottom-left
+  x = 14
+  y = -32
+  width = 72
+  height = 21
+  label =
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  clicksound = [source:local]/config/fancymenu/assets/darkfest/click.ogg
+  appearance_delay_seconds = 0.0
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  backgroundnormal = [source:local]/config/fancymenu/assets/darkfest/btn_volver_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/darkfest/btn_volver_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/darkfest/btn_volver_normal.png
+  nine_slice_custom_background = false
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = fancymenu_options_options.title
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = fancymenu_options_context_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = fancymenu_options_options.online
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = fancymenu_options_options.difficulty
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = fancymenu_options_options.telemetry
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = fancymenu_options_options.credits_and_attribution
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = fancymenu_options_narrator.button.difficulty_lock
+  is_hidden = true
+}

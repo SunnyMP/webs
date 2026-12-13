@@ -1,0 +1,133 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = death_screen
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 1797031633125
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+customization {
+  action = setscale
+  scale = 3.0
+}
+
+customization {
+  action = autoscale
+  basewidth = 1280
+  baseheight = 720
+}
+
+element {
+  element_type = image
+  instance_identifier = df_shade
+  source = [source:local]/config/fancymenu/assets/darkfest/shade_left.png
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 10
+  height = 10
+  stretch_x = true
+  stretch_y = true
+}
+
+element {
+  element_type = image
+  instance_identifier = df_h_muerto
+  source = [source:local]/config/fancymenu/assets/darkfest/h_muerto.png
+  anchor_point = mid-left
+  x = 18
+  y = -70
+  width = 148
+  height = 28
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.2
+}
+
+element {
+  element_type = image
+  instance_identifier = df_muerto
+  source = [source:local]/config/fancymenu/assets/darkfest/muerto.apng
+  anchor_point = mid-left
+  x = 24
+  y = -112
+  width = 29
+  height = 29
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.2
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = death_screen_cause_of_death
+  anchor_point = mid-left
+  x = 24
+  y = -38
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_deathscreen_respawn_button
+  anchor_point = mid-left
+  x = 22
+  y = -12
+  width = 138
+  height = 26
+  label =
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  clicksound = [source:local]/config/fancymenu/assets/darkfest/click.ogg
+  appearance_delay_seconds = 0.0
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  backgroundnormal = [source:local]/config/fancymenu/assets/darkfest/btn_reaparecer_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/darkfest/btn_reaparecer_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/darkfest/btn_reaparecer_normal.png
+  nine_slice_custom_background = false
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_deathscreen_titlemenu_button
+  anchor_point = mid-left
+  x = 22
+  y = 16
+  width = 74
+  height = 26
+  label =
+  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
+  clicksound = [source:local]/config/fancymenu/assets/darkfest/click.ogg
+  appearance_delay_seconds = 0.0
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
+  backgroundnormal = [source:local]/config/fancymenu/assets/darkfest/btn_salir_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/darkfest/btn_salir_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/darkfest/btn_salir_normal.png
+  nine_slice_custom_background = false
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = death_screen_title
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = death_screen_score
+  is_hidden = true
+}

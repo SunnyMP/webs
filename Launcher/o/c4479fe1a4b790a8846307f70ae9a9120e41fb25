@@ -1,0 +1,9 @@
+lang:es_es
+renderDistance:10
+simulationDistance:8
+maxFps:240
+enableVsync:false
+onboardAccessibility:false
+tutorialStep:none
+skipMultiplayerWarning:true
+joinedFirstServer:true

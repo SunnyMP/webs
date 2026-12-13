@@ -1,0 +1,209 @@
+type = customizablemenus
+
+net.minecraft.class_442 {
+}
+
+net.minecraft.client.gui.screens.TitleScreen {
+}
+
+net.minecraft.class_433 {
+}
+
+net.minecraft.client.gui.screens.PauseScreen {
+}
+
+net.minecraft.class_429 {
+}
+
+net.minecraft.client.gui.screens.options.OptionsScreen {
+}
+
+net.minecraft.class_4189 {
+}
+
+net.minecraft.client.gui.screens.options.AccessibilityOptionsScreen {
+}
+
+net.minecraft.class_404 {
+}
+
+net.minecraft.client.gui.screens.options.ChatOptionsScreen {
+}
+
+net.minecraft.class_9246 {
+}
+
+net.minecraft.client.gui.screens.options.FontOptionsScreen {
+}
+
+net.minecraft.class_426 {
+}
+
+net.minecraft.client.gui.screens.options.LanguageSelectScreen {
+}
+
+net.minecraft.class_4288 {
+}
+
+net.minecraft.client.gui.screens.options.MouseSettingsScreen {
+}
+
+net.minecraft.class_6777 {
+}
+
+net.minecraft.client.gui.screens.options.OnlineOptionsScreen {
+}
+
+net.minecraft.class_440 {
+}
+
+net.minecraft.client.gui.screens.options.SkinCustomizationScreen {
+}
+
+net.minecraft.class_443 {
+}
+
+net.minecraft.client.gui.screens.options.SoundOptionsScreen {
+}
+
+net.minecraft.class_446 {
+}
+
+net.minecraft.client.gui.screens.options.VideoSettingsScreen {
+}
+
+net.minecraft.class_458 {
+}
+
+net.minecraft.client.gui.screens.options.controls.ControlsScreen {
+}
+
+net.minecraft.class_6599 {
+}
+
+net.minecraft.client.gui.screens.options.controls.KeyBindsScreen {
+}
+
+net.minecraft.class_5375 {
+}
+
+net.minecraft.client.gui.screens.packs.PackSelectionScreen {
+}
+
+net.minecraft.class_8219 {
+}
+
+net.minecraft.client.gui.screens.CreditsAndAttributionScreen {
+}
+
+net.minecraft.class_7944 {
+}
+
+net.minecraft.client.gui.screens.telemetry.TelemetryInfoScreen {
+}
+
+net.minecraft.class_412 {
+}
+
+net.minecraft.client.gui.screens.ConnectScreen {
+}
+
+net.minecraft.class_418 {
+}
+
+net.minecraft.client.gui.screens.DeathScreen {
+}
+
+net.minecraft.class_418$class_8183 {
+}
+
+net.minecraft.client.gui.screens.DeathScreen$TitleConfirmScreen {
+}
+
+net.minecraft.class_419 {
+}
+
+net.minecraft.client.gui.screens.DisconnectedScreen {
+}
+
+net.minecraft.class_424 {
+}
+
+net.minecraft.client.gui.screens.GenericMessageScreen {
+}
+
+net.minecraft.class_3928 {
+}
+
+net.minecraft.client.gui.screens.LevelLoadingScreen {
+}
+
+net.minecraft.class_435 {
+}
+
+net.minecraft.client.gui.screens.ProgressScreen {
+}
+
+net.minecraft.class_8671 {
+}
+
+net.minecraft.client.gui.screens.multiplayer.ServerReconfigScreen {
+}
+
+net.minecraft.class_500 {
+}
+
+net.minecraft.client.gui.screens.multiplayer.JoinMultiplayerScreen {
+}
+
+net.minecraft.class_420 {
+}
+
+net.minecraft.client.gui.screens.DirectJoinServerScreen {
+}
+
+net.minecraft.class_422 {
+}
+
+net.minecraft.client.gui.screens.ManageServerScreen {
+}
+
+net.minecraft.class_410 {
+}
+
+net.minecraft.client.gui.screens.ConfirmScreen {
+}
+
+net.minecraft.class_407 {
+}
+
+net.minecraft.client.gui.screens.ConfirmLinkScreen {
+}
+
+net.minecraft.class_403 {
+}
+
+net.minecraft.client.gui.screens.AlertScreen {
+}
+
+net.minecraft.class_8032 {
+}
+
+net.minecraft.client.gui.screens.AccessibilityOnboardingScreen {
+}
+
+net.minecraft.class_11777 {
+}
+
+net.minecraft.client.gui.screens.multiplayer.CodeOfConductScreen {
+}
+
+net.minecraft.class_445 {
+}
+
+net.minecraft.client.gui.screens.WinScreen {
+}
+
+net.caffeinemc.mods.sodium.client.gui.VideoSettingsScreen {
+}
+
