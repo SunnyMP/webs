@@ -1,9 +1,9 @@
 type = fancymenu_layout
 
 layout-meta {
-  identifier = title_confirm_screen
+  identifier = death_screen
   render_custom_elements_behind_vanilla = true
-  last_edited_time = 1797031633127
+  last_edited_time = 1797392583515
   is_enabled = true
   randommode = false
   randomgroup = 1
@@ -37,13 +37,28 @@ element {
 
 element {
   element_type = image
-  instance_identifier = df_h_salir
-  source = [source:local]/config/fancymenu/assets/darkfest/h_salir.png
+  instance_identifier = df_h_muerto
+  source = [source:local]/config/fancymenu/assets/darkfest/h_muerto.png
   anchor_point = mid-left
   x = 18
-  y = -84
-  width = 269
-  height = 23
+  y = -70
+  width = 148
+  height = 28
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.2
+}
+
+element {
+  element_type = image
+  instance_identifier = df_muerto
+  source = [source:local]/config/fancymenu/assets/darkfest/muerto.apng
+  anchor_point = mid-left
+  x = 24
+  y = -112
+  width = 29
+  height = 29
   fade_in_v2 = every_time
   fade_out = every_time
   fade_out_speed = 1.5
@@ -52,10 +67,19 @@ element {
 
 vanilla_button {
   element_type = vanilla_button
-  instance_identifier = 502510
+  instance_identifier = death_screen_cause_of_death
+  anchor_point = mid-left
+  x = 24
+  y = -38
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_deathscreen_respawn_button
   anchor_point = mid-left
   x = 22
-  y = -20
+  y = -12
   width = 138
   height = 26
   label =
@@ -75,11 +99,11 @@ vanilla_button {
 
 vanilla_button {
   element_type = vanilla_button
-  instance_identifier = 348510
+  instance_identifier = mc_deathscreen_titlemenu_button
   anchor_point = mid-left
   x = 22
-  y = 8
-  width = 162
+  y = 16
+  width = 74
   height = 26
   label =
   hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
@@ -89,21 +113,21 @@ vanilla_button {
   fade_out = every_time
   fade_out_speed = 1.5
   fade_in_speed = 1.5
-  backgroundnormal = [source:local]/config/fancymenu/assets/darkfest/btn_salir_menu_normal.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/darkfest/btn_salir_menu_hover.png
-  background_texture_inactive = [source:local]/config/fancymenu/assets/darkfest/btn_salir_menu_normal.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/darkfest/btn_salir_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/darkfest/btn_salir_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/darkfest/btn_salir_normal.png
   nine_slice_custom_background = false
   is_hidden = false
 }
 
 vanilla_button {
   element_type = vanilla_button
-  instance_identifier = 430469
+  instance_identifier = death_screen_title
   is_hidden = true
 }
 
 vanilla_button {
   element_type = vanilla_button
-  instance_identifier = 421469
+  instance_identifier = death_screen_score
   is_hidden = true
 }

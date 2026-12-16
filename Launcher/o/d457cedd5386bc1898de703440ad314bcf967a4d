@@ -1,9 +1,9 @@
 type = fancymenu_layout
 
 layout-meta {
-  identifier = connect_screen
+  identifier = generic_dirt_message_screen
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797031633131
+  last_edited_time = 1797392583520
   is_enabled = true
   randommode = false
   randomgroup = 1
@@ -46,19 +46,19 @@ element {
 
 element {
   element_type = image
-  instance_identifier = df_h_conectando
-  source = [source:local]/config/fancymenu/assets/darkfest/h_conectando.png
+  instance_identifier = df_h_espera
+  source = [source:local]/config/fancymenu/assets/darkfest/h_espera.png
   anchor_point = mid-left
   x = 18
   y = -62
-  width = 208
+  width = 111
   height = 23
 }
 
 element {
   element_type = text_v2
-  instance_identifier = df_status
-  source = {"placeholder":"vanillabuttonlabel","values":{"locator":"connect_screen:status"}}
+  instance_identifier = df_message
+  source = {"placeholder":"vanillabuttonlabel","values":{"locator":"generic_dirt_message_screen:message"}}
   source_mode = direct
   case_mode = upper
   parse_markdown = false
@@ -86,25 +86,6 @@ element {
 
 vanilla_button {
   element_type = vanilla_button
-  instance_identifier = 400382
-  anchor_point = mid-left
-  x = 22
-  y = 4
-  width = 114
-  height = 26
-  label =
-  hoversound = [source:local]/config/fancymenu/assets/darkfest/hover.ogg
-  clicksound = [source:local]/config/fancymenu/assets/darkfest/click.ogg
-  appearance_delay_seconds = 0.0
-  backgroundnormal = [source:local]/config/fancymenu/assets/darkfest/btn_cancelar_normal.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/darkfest/btn_cancelar_hover.png
-  background_texture_inactive = [source:local]/config/fancymenu/assets/darkfest/btn_cancelar_normal.png
-  nine_slice_custom_background = false
-  is_hidden = false
-}
-
-vanilla_button {
-  element_type = vanilla_button
-  instance_identifier = status
+  instance_identifier = message
   is_hidden = true
 }

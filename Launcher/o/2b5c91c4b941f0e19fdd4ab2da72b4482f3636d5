@@ -3,7 +3,7 @@ type = fancymenu_layout
 layout-meta {
   identifier = title_screen
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797031633087
+  last_edited_time = 1797392583507
   is_enabled = true
   randommode = false
   randomgroup = 1
@@ -53,6 +53,43 @@ element {
   fade_out = every_time
   fade_out_speed = 1.5
   fade_in_speed = 0.6
+}
+
+element {
+  element_type = image
+  instance_identifier = df_splash
+  source = [source:local]/config/fancymenu/assets/darkfest/splash.apng
+  anchor_point = mid-left
+  x = 17
+  y = -40
+  width = 118
+  height = 10
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.2
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = df_online
+  source = EN LINEA {"placeholder":"serverplayercount","values":{"ip":"X.MINEMU.NET:10003"}}
+  source_mode = direct
+  case_mode = upper
+  parse_markdown = false
+  auto_line_wrapping = false
+  scale = 0.9
+  markdown_style_text_color = #FFD678
+  markdown_style_text_shadow = true
+  anchor_point = mid-left
+  x = 96
+  y = -14
+  width = 120
+  height = 12
+  fade_in_v2 = every_time
+  fade_out = every_time
+  fade_out_speed = 1.5
+  fade_in_speed = 1.5
 }
 
 element {
