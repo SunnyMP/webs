@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canif: mezclador de sonido y conversor para Windows</title>
+<meta name="description" content="Canif controla el volumen y la salida de cada app, suma el sonido de una app a tu micrófono y comprime o convierte videos, audios e imágenes.">
+<link rel="icon" href="assets/icono.png">
+<style>
+:root{color-scheme:dark;--side:#14181e;--bg:#20262c;--panel:#2b3138;--line:#434b55;--text:#f4f6f8;--dim:#aeb7c1;--maestro:#7a7cff;--juego:#1fcf92;--chat:#3fa2ff;--medios:#ff4a93;--aux:#a968ff;--micro:#ff9f3d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Segoe UI",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.wrap{width:min(1080px,100% - 40px);margin:auto}
+header{position:sticky;top:0;z-index:1;background:var(--side)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px}
+header a{text-decoration:none}
+.marca{display:flex;align-items:center;gap:10px;font-weight:600;font-size:18px}
+.marca img{width:28px;height:28px}
+nav{display:flex;gap:20px;color:var(--dim)}
+nav a:hover{color:var(--text)}
+.hero{background:var(--side);padding:64px 0 0}
+h1{font-size:clamp(34px,5.4vw,58px);line-height:1.08;letter-spacing:-.02em;margin:0 0 18px;max-width:17ch;font-weight:650}
+.hero p{max-width:58ch;color:var(--dim);font-size:18px;margin:0 0 26px}
+.boton{display:inline-block;background:#fff;color:#14181e;text-decoration:none;font-weight:600;padding:12px 24px;border-radius:5px}
+.boton:hover{background:#dfe5eb}
+.hero small{display:block;color:var(--dim);margin-top:12px}
+.canales{display:grid;grid-template-columns:repeat(6,1fr);margin-top:48px}
+.canales i{height:4px;background:var(--c)}
+.captura{display:block;width:100%;height:auto;background:var(--side)}
+section{padding:64px 0 0}
+h2{font-size:30px;letter-spacing:-.01em;margin:0 0 20px}
+h3{font-size:18px;margin:0 0 6px}
+.wiki{display:grid;grid-template-columns:200px minmax(0,1fr);gap:48px}
+.indice{position:sticky;top:80px;align-self:start;display:grid;gap:8px;color:var(--dim)}
+.indice a{text-decoration:none;padding-left:12px;border-left:3px solid var(--c,var(--line))}
+.indice a:hover{color:var(--text)}
+article{padding:0 0 36px;max-width:70ch}
+article+article{border-top:1px solid var(--line);padding-top:32px}
+article h3{font-size:22px}
+article p,article ul,article ol{margin:0 0 14px}
+article li{margin:4px 0}
+article img{border-radius:6px;margin:8px 0 14px}
+.nota{background:var(--panel);border-radius:6px;padding:14px 18px}
+footer{margin-top:64px;padding:28px 0;background:var(--side);color:var(--dim)}
+@media(max-width:760px){.wiki{grid-template-columns:1fr;gap:28px}.indice{position:static;grid-template-columns:1fr 1fr}nav{gap:14px;font-size:14px}.hero{padding-top:40px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="marca" href="./"><img src="assets/icono.png" alt="">Canif</a>
+  <nav><a href="#wiki">Wiki</a><a href="#novedades">Novedades</a><a href="../">Sunny</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1>El sonido de tu PC, canal por canal</h1>
+  <p>Canif te deja bajar el juego sin bajar a tus amigos, mandar la música a otros auriculares y poner una app en tu micrófono. También comprime y convierte tus archivos.</p>
+  <a class="boton" href="Canif-Instalador.exe" download>Descargar para Windows</a>
+  <small>Versión <span id="version">1.3.0</span> para Windows 10 y 11 de 64 bits. Gratis, sin cuenta y sin anuncios.</small>
+  <div class="canales" aria-hidden="true"><i style="--c:var(--maestro)"></i><i style="--c:var(--juego)"></i><i style="--c:var(--chat)"></i><i style="--c:var(--medios)"></i><i style="--c:var(--aux)"></i><i style="--c:var(--micro)"></i></div>
+  <img class="captura" src="assets/mezclador.png" width="844" height="491" alt="Mezclador de Canif con los canales Maestro, En juego, Chat, Medios, Aux y Micrófono">
+</div></div>
+
+<section id="wiki"><div class="wrap">
+  <h2>Wiki</h2>
+  <div class="wiki">
+    <div class="indice">
+      <a href="#instalar">Instalar</a>
+      <a href="#mezclador" style="--c:var(--maestro)">Mezclador</a>
+      <a href="#salidas" style="--c:var(--juego)">Salidas</a>
+      <a href="#microfono" style="--c:var(--micro)">Micrófono</a>
+      <a href="#maestro" style="--c:var(--maestro)">Canif - Maestro</a>
+      <a href="#convertir" style="--c:var(--medios)">Convertir</a>
+      <a href="#actualizar">Actualizar</a>
+      <a href="#problemas">Problemas</a>
+    </div>
+    <div>
+      <article id="instalar"><h3>Instalar</h3>
+        <ol><li>Descarga el instalador y ábrelo. No pide permisos de administrador.</li><li>Abre Canif desde el menú Inicio.</li><li>Al cerrar la ventana, Canif sigue junto al reloj. Para apagarlo, clic derecho en su icono y «Salir».</li></ol>
+        <p class="nota">Canif no está firmado, así que Windows o tu antivirus pueden avisar. Descárgalo solo desde esta página.</p></article>
+      <article id="mezclador"><h3>Mezclador</h3>
+        <p>Cada app que suena aparece en un canal. Arrástrala a otro, o púlsala y elige el canal: Canif lo recuerda.</p>
+        <ul><li><strong>Maestro</strong> mueve todos los canales a la vez y mantiene la proporción entre ellos.</li><li><strong>ChatMix</strong> da más volumen al juego o al chat con un solo control.</li></ul></article>
+      <article id="salidas"><h3>Salidas</h3>
+        <p>Maestro marca la salida general. Los demás canales la siguen, o usan la suya: por ejemplo, el juego en los auriculares y la música en los altavoces. Funciona con Bluetooth, USB, HDMI y auxiliar.</p>
+        <p>El número «Dispositivo» es el volumen de esa salida. Escribe un valor de 0 a 100 y pulsa Intro.</p></article>
+      <article id="microfono"><h3>Micrófono: que se oiga una app cuando hablas</h3>
+        <ol><li>Instala <a href="https://vb-audio.com/Cable/" rel="noopener">VB-Cable</a>, que es gratuito, y reinicia el PC.</li><li>En el canal Micrófono elige tu micrófono y la app.</li><li>Pulsa «Micro» para activarlo. «App» enciende o apaga solo el sonido de la app.</li><li>En Discord u otra app, elige «Canif - Micrófono».</li></ol>
+        <p>Se captura la app entera. En un navegador suenan todas las pestañas.</p></article>
+      <article id="maestro"><h3>Canif - Maestro en Windows</h3>
+        <p>Es opcional. Añade «Canif - Maestro» a las salidas de Windows, y Canif manda ese sonido a la salida que elijas. Necesita un segundo cable virtual, <a href="https://vb-audio.com/Cable/" rel="noopener">Hi-Fi Cable</a>, distinto del que usa el micrófono.</p></article>
+      <article id="convertir"><h3>Convertir y comprimir</h3>
+        <img class="captura" src="assets/convertir.png" width="844" height="491" loading="lazy" alt="Lista de archivos del conversor, con casillas para elegir cuáles convertir">
+        <ol><li>Arrastra los archivos a la lista. Pasa el ratón por encima, o haz clic derecho, para ver una vista previa.</li><li>Marca los que quieras convertir.</li><li>Elige formato y calidad, y pulsa «Convertir».</li></ol>
+        <ul><li><strong>Video:</strong> MP4, MKV, WEBM, MOV y GIF, o solo su audio.</li><li><strong>Audio:</strong> MP3, OGG, M4A, WAV y FLAC.</li><li><strong>Imagen:</strong> JPG, PNG, WEBP y GIF.</li></ul>
+        <p>El original no se toca: el resultado queda a su lado y termina en «-canif». La primera vez puede pedirte descargar FFmpeg, el programa gratuito que hace la conversión.</p></article>
+      <article id="actualizar"><h3>Actualizar</h3>
+        <p>Canif avisa cuando hay una versión nueva. También puedes buscarla con el engranaje, en «Buscar actualizaciones».</p></article>
+      <article id="problemas"><h3>Problemas frecuentes</h3>
+        <p><strong>No se oye nada.</strong> Revisa la salida de Maestro y que el número «Dispositivo» no esté en 0 ni en rojo.</p>
+        <p><strong>La salida cambia sola.</strong> Cierra otros mezcladores, como SteelSeries Sonar.</p>
+        <p><strong>No me oyen en Discord.</strong> Comprueba que «Micro» esté activado y que Discord use «Canif - Micrófono».</p>
+        <p><strong>Un MP3 no se puede pasar a GIF.</strong> Es solo sonido, no hay imagen con la que hacer el GIF.</p></article>
+    </div>
+  </div>
+</div></section>
+
+<section id="novedades"><div class="wrap">
+  <h2>Novedades</h2>
+  <h3>1.3.0</h3>
+  <ul><li>Vista previa y casillas para elegir qué archivos convertir.</li><li>Las imágenes también se pasan a GIF, y se admiten JFIF y AVIF.</li><li>Volumen del dispositivo escrito en porcentaje e interfaz más compacta.</li><li>Botón propio para el sonido de la app en el micrófono.</li></ul>
+</div></section>
+
+<footer><div class="wrap">Canif, un proyecto de Sunny. No tiene relación con SteelSeries, VB-Audio ni FFmpeg.</div></footer>
+<script>fetch('version.json').then(r=>r.json()).then(v=>{document.getElementById('version').textContent=v.version.replace(/\.0$/,'')}).catch(()=>{})</script>
+</body>
+</html>
