@@ -60,8 +60,8 @@ footer .ia{margin-left:auto}
 <div class="hero"><div class="wrap">
   <h1>El sonido de tu PC, canal por canal</h1>
   <p>Canif te deja bajar el juego sin bajar a tus amigos, mandar la música a otros auriculares y poner una app en tu micrófono. También comprime y convierte tus archivos.</p>
-  <a class="boton" href="Canif-Instalador.exe?v=1.4.0" download="Canif-Instalador.exe">Descargar para Windows</a>
-  <small>Versión <span id="version">1.4.0</span> para Windows 10 y 11 de 64 bits. Gratis, sin cuenta y sin anuncios.</small>
+  <a class="boton" href="Canif-Instalador.exe?v=1.5.0" download="Canif-Instalador.exe">Descargar para Windows</a>
+  <small>Versión <span id="version">1.5.0</span> para Windows 10 y 11 de 64 bits. Gratis, sin cuenta y sin anuncios.</small>
   <div class="canales" aria-hidden="true"><i style="--c:var(--maestro)"></i><i style="--c:var(--juego)"></i><i style="--c:var(--chat)"></i><i style="--c:var(--medios)"></i><i style="--c:var(--aux)"></i><i style="--c:var(--micro)"></i></div>
   <img class="captura" src="assets/mezclador.png" width="1112" height="666" alt="Mezclador de Canif con los canales Maestro, En juego, Chat, Medios, Aux y Micrófono">
 </div></div>
@@ -83,6 +83,7 @@ footer .ia{margin-left:auto}
     <div>
       <article id="instalar"><h3>Instalar</h3>
         <ol><li>Descarga el instalador y ábrelo. No pide permisos de administrador.</li><li>Abre Canif desde el menú Inicio.</li><li>Al cerrar la ventana, Canif sigue junto al reloj. Para apagarlo, clic derecho en su icono y «Salir».</li></ol>
+        <p>Canif se abre con Windows, minimizado junto al reloj. Puedes quitarlo con el engranaje. Al abrirse, si tienes los cables virtuales, pone su salida y su micrófono en Windows; al salir, vuelven los tuyos.</p>
         <p class="nota">Canif no tiene firma digital, así que Windows o tu antivirus pueden avisar o retenerlo unos minutos mientras lo analizan. Descárgalo solo desde esta página.</p></article>
       <article id="mezclador"><h3>Mezclador</h3>
         <p>Cada app que suena aparece en un canal. Arrástrala a otro, o púlsala y elige el canal: Canif lo recuerda.</p>
@@ -91,10 +92,11 @@ footer .ia{margin-left:auto}
         <p>Maestro marca la salida general. Los demás canales la siguen, o usan la suya: por ejemplo, el juego en los auriculares y la música en los altavoces. Funciona con Bluetooth, USB, HDMI y auxiliar.</p>
         <p>El porcentaje es el volumen del canal, no el de Windows. Escribe un valor de 0 a 100 y pulsa Intro o haz clic en otra parte.</p></article>
       <article id="varios"><h3>Sonido en varios dispositivos a la vez</h3>
-        <ol><li>Conecta los auriculares y altavoces en Windows, también si son Bluetooth.</li><li>Pulsa «+» junto a la salida de Maestro y marca los que quieras.</li><li>Ajusta el volumen de cada uno en esa misma lista.</li></ol>
+        <ol><li>Conecta los auriculares y altavoces en Windows, también si son Bluetooth.</li><li>Abre «Salidas», a la izquierda, y marca los que quieras.</li><li>Ajusta el volumen de cada uno ahí mismo.</li></ol>
+        <img class="captura" src="assets/salidas.png" width="1112" height="666" loading="lazy" alt="Sección Salidas de Canif, con la lista de dispositivos conectados">
         <p>Se repite todo lo que suena en el PC, aunque un canal tenga otra salida. El Bluetooth va un poco por detrás: si oyes eco, elige en Maestro el dispositivo que suena más tarde y sube el retraso de los otros. Cuántos dispositivos Bluetooth puedes usar a la vez depende de tu adaptador.</p></article>
       <article id="microfono"><h3>Micrófono: que se oiga una app cuando hablas</h3>
-        <ol><li>Instala <a href="https://vb-audio.com/Cable/" rel="noopener">VB-Cable</a>, que es gratuito, y reinicia el PC.</li><li>En el canal Micrófono elige tu micrófono y la app.</li><li>Pulsa «Micro» para activarlo. «App» enciende o apaga solo el sonido de la app.</li><li>En Discord u otra app, elige «Canif - Micrófono».</li></ol>
+        <ol><li>Instala <a href="https://vb-audio.com/Cable/" rel="noopener">VB-Cable</a>, que es gratuito, y reinicia el PC.</li><li>En el canal Micrófono elige tu micrófono y la app.</li><li>«Micro» lo activa o lo apaga; la primera vez ya viene activado. «App» enciende o apaga solo el sonido de la app.</li><li>En Discord u otra app, elige «Canif - Micrófono».</li></ol>
         <p>Se captura la app entera. En un navegador suenan todas las pestañas.</p></article>
       <article id="maestro"><h3>Canif - Maestro en Windows</h3>
         <p>Es opcional. Añade «Canif - Maestro» a las salidas de Windows, y Canif manda ese sonido a la salida que elijas. Necesita un segundo cable virtual, <a href="https://vb-audio.com/Cable/" rel="noopener">Hi-Fi Cable</a>, distinto del que usa el micrófono.</p></article>
@@ -106,7 +108,7 @@ footer .ia{margin-left:auto}
       <article id="actualizar"><h3>Actualizar</h3>
         <p>Canif avisa cuando hay una versión nueva. También puedes buscarla con el engranaje, en «Buscar actualizaciones».</p></article>
       <article id="problemas"><h3>Problemas frecuentes</h3>
-        <p><strong>«No se puede ejecutar archivo en la carpeta temporal».</strong> Tu antivirus está analizando el instalador. Espera a que termine y ábrelo de nuevo. Si sigue igual, descarga <a href="Canif.exe?v=1.4.0" download="Canif.exe">Canif sin instalador</a>, guárdalo en una carpeta tuya y ábrelo desde ahí.</p>
+        <p><strong>«No se puede ejecutar archivo en la carpeta temporal».</strong> Tu antivirus está analizando el instalador. Espera a que termine y ábrelo de nuevo. Si sigue igual, descarga <a href="Canif.exe?v=1.5.0" download="Canif.exe">Canif sin instalador</a>, guárdalo en una carpeta tuya y ábrelo desde ahí.</p>
         <p><strong>No se oye nada.</strong> Revisa la salida de Maestro, su porcentaje y el volumen de Windows.</p>
         <p><strong>La salida cambia sola.</strong> Cierra otros mezcladores, como SteelSeries Sonar.</p>
         <p><strong>No me oyen en Discord.</strong> Comprueba que «Micro» esté activado y que Discord use «Canif - Micrófono».</p>
@@ -117,6 +119,8 @@ footer .ia{margin-left:auto}
 
 <section id="novedades"><div class="wrap">
   <h2>Novedades</h2>
+  <h3>1.5</h3>
+  <ul><li>Se abre con Windows, minimizado junto al reloj.</li><li>Pone sola su salida y su micrófono en Windows al abrirse.</li><li>Sección «Salidas» para elegir por qué dispositivos suena a la vez.</li></ul>
   <h3>1.4</h3>
   <ul><li>Sonido en varios dispositivos a la vez.</li><li>El porcentaje de cada canal se puede escribir y ya no cambia el volumen de Windows.</li></ul>
   <h3>1.3</h3>
