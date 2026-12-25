@@ -45,6 +45,8 @@ article li{margin:4px 0}
 article img{border-radius:6px;margin:8px 0 14px}
 .nota{background:var(--panel);border-radius:6px;padding:14px 18px}
 footer{margin-top:64px;padding:28px 0;background:var(--side);color:var(--dim)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px}
+footer .ia{margin-left:auto}
 @media(max-width:760px){.wiki{grid-template-columns:1fr;gap:28px}.indice{position:static;grid-template-columns:1fr 1fr}nav{gap:14px;font-size:14px}.hero{padding-top:40px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -59,9 +61,9 @@ footer{margin-top:64px;padding:28px 0;background:var(--side);color:var(--dim)}
   <h1>El sonido de tu PC, canal por canal</h1>
   <p>Canif te deja bajar el juego sin bajar a tus amigos, mandar la música a otros auriculares y poner una app en tu micrófono. También comprime y convierte tus archivos.</p>
   <a class="boton" href="Canif-Instalador.exe" download>Descargar para Windows</a>
-  <small>Versión <span id="version">1.3.0</span> para Windows 10 y 11 de 64 bits. Gratis, sin cuenta y sin anuncios.</small>
+  <small>Versión <span id="version">1.4.0</span> para Windows 10 y 11 de 64 bits. Gratis, sin cuenta y sin anuncios.</small>
   <div class="canales" aria-hidden="true"><i style="--c:var(--maestro)"></i><i style="--c:var(--juego)"></i><i style="--c:var(--chat)"></i><i style="--c:var(--medios)"></i><i style="--c:var(--aux)"></i><i style="--c:var(--micro)"></i></div>
-  <img class="captura" src="assets/mezclador.png" width="844" height="491" alt="Mezclador de Canif con los canales Maestro, En juego, Chat, Medios, Aux y Micrófono">
+  <img class="captura" src="assets/mezclador.png" width="1112" height="666" alt="Mezclador de Canif con los canales Maestro, En juego, Chat, Medios, Aux y Micrófono">
 </div></div>
 
 <section id="wiki"><div class="wrap">
@@ -71,6 +73,7 @@ footer{margin-top:64px;padding:28px 0;background:var(--side);color:var(--dim)}
       <a href="#instalar">Instalar</a>
       <a href="#mezclador" style="--c:var(--maestro)">Mezclador</a>
       <a href="#salidas" style="--c:var(--juego)">Salidas</a>
+      <a href="#varios" style="--c:var(--chat)">Varios dispositivos</a>
       <a href="#microfono" style="--c:var(--micro)">Micrófono</a>
       <a href="#maestro" style="--c:var(--maestro)">Canif - Maestro</a>
       <a href="#convertir" style="--c:var(--medios)">Convertir</a>
@@ -80,13 +83,16 @@ footer{margin-top:64px;padding:28px 0;background:var(--side);color:var(--dim)}
     <div>
       <article id="instalar"><h3>Instalar</h3>
         <ol><li>Descarga el instalador y ábrelo. No pide permisos de administrador.</li><li>Abre Canif desde el menú Inicio.</li><li>Al cerrar la ventana, Canif sigue junto al reloj. Para apagarlo, clic derecho en su icono y «Salir».</li></ol>
-        <p class="nota">Canif no está firmado, así que Windows o tu antivirus pueden avisar. Descárgalo solo desde esta página.</p></article>
+        <p class="nota">Canif no tiene firma digital, así que Windows o tu antivirus pueden avisar o retenerlo unos minutos mientras lo analizan. Descárgalo solo desde esta página.</p></article>
       <article id="mezclador"><h3>Mezclador</h3>
         <p>Cada app que suena aparece en un canal. Arrástrala a otro, o púlsala y elige el canal: Canif lo recuerda.</p>
         <ul><li><strong>Maestro</strong> mueve todos los canales a la vez y mantiene la proporción entre ellos.</li><li><strong>ChatMix</strong> da más volumen al juego o al chat con un solo control.</li></ul></article>
       <article id="salidas"><h3>Salidas</h3>
         <p>Maestro marca la salida general. Los demás canales la siguen, o usan la suya: por ejemplo, el juego en los auriculares y la música en los altavoces. Funciona con Bluetooth, USB, HDMI y auxiliar.</p>
-        <p>El número «Dispositivo» es el volumen de esa salida. Escribe un valor de 0 a 100 y pulsa Intro.</p></article>
+        <p>El porcentaje es el volumen del canal, no el de Windows. Escribe un valor de 0 a 100 y pulsa Intro o haz clic en otra parte.</p></article>
+      <article id="varios"><h3>Sonido en varios dispositivos a la vez</h3>
+        <ol><li>Conecta los auriculares y altavoces en Windows, también si son Bluetooth.</li><li>Pulsa «+» junto a la salida de Maestro y marca los que quieras.</li><li>Ajusta el volumen de cada uno en esa misma lista.</li></ol>
+        <p>Se repite todo lo que suena en el PC, aunque un canal tenga otra salida. El Bluetooth va un poco por detrás: si oyes eco, elige en Maestro el dispositivo que suena más tarde y sube el retraso de los otros. Cuántos dispositivos Bluetooth puedes usar a la vez depende de tu adaptador.</p></article>
       <article id="microfono"><h3>Micrófono: que se oiga una app cuando hablas</h3>
         <ol><li>Instala <a href="https://vb-audio.com/Cable/" rel="noopener">VB-Cable</a>, que es gratuito, y reinicia el PC.</li><li>En el canal Micrófono elige tu micrófono y la app.</li><li>Pulsa «Micro» para activarlo. «App» enciende o apaga solo el sonido de la app.</li><li>En Discord u otra app, elige «Canif - Micrófono».</li></ol>
         <p>Se captura la app entera. En un navegador suenan todas las pestañas.</p></article>
@@ -100,7 +106,8 @@ footer{margin-top:64px;padding:28px 0;background:var(--side);color:var(--dim)}
       <article id="actualizar"><h3>Actualizar</h3>
         <p>Canif avisa cuando hay una versión nueva. También puedes buscarla con el engranaje, en «Buscar actualizaciones».</p></article>
       <article id="problemas"><h3>Problemas frecuentes</h3>
-        <p><strong>No se oye nada.</strong> Revisa la salida de Maestro y que el número «Dispositivo» no esté en 0 ni en rojo.</p>
+        <p><strong>«No se puede ejecutar archivo en la carpeta temporal».</strong> Tu antivirus está analizando el instalador. Espera a que termine y ábrelo de nuevo. Si sigue igual, descarga <a href="Canif.exe" download>Canif sin instalador</a>, guárdalo en una carpeta tuya y ábrelo desde ahí.</p>
+        <p><strong>No se oye nada.</strong> Revisa la salida de Maestro, su porcentaje y el volumen de Windows.</p>
         <p><strong>La salida cambia sola.</strong> Cierra otros mezcladores, como SteelSeries Sonar.</p>
         <p><strong>No me oyen en Discord.</strong> Comprueba que «Micro» esté activado y que Discord use «Canif - Micrófono».</p>
         <p><strong>Un MP3 no se puede pasar a GIF.</strong> Es solo sonido, no hay imagen con la que hacer el GIF.</p></article>
@@ -110,11 +117,13 @@ footer{margin-top:64px;padding:28px 0;background:var(--side);color:var(--dim)}
 
 <section id="novedades"><div class="wrap">
   <h2>Novedades</h2>
+  <h3>1.4.0</h3>
+  <ul><li>Sonido en varios dispositivos a la vez, cada uno con su volumen y su retraso.</li><li>El porcentaje es ahora el volumen del canal: Canif ya no cambia el volumen de Windows.</li><li>Hacer clic en otra parte confirma el número escrito.</li><li>Los canales ya no se estiran en pantalla completa.</li><li>El instalador ya no se queda esperando al actualizar desde la 1.2.</li></ul>
   <h3>1.3.0</h3>
   <ul><li>Vista previa y casillas para elegir qué archivos convertir.</li><li>Las imágenes también se pasan a GIF, y se admiten JFIF y AVIF.</li><li>Volumen del dispositivo escrito en porcentaje e interfaz más compacta.</li><li>Botón propio para el sonido de la app en el micrófono.</li></ul>
 </div></section>
 
-<footer><div class="wrap">Canif, un proyecto de Sunny. No tiene relación con SteelSeries, VB-Audio ni FFmpeg.</div></footer>
+<footer><div class="wrap"><span>Canif, un proyecto de Sunny. No tiene relación con SteelSeries, VB-Audio ni FFmpeg.</span><span class="ia">Creado con ayuda de inteligencia artificial</span></div></footer>
 <script>fetch('version.json').then(r=>r.json()).then(v=>{document.getElementById('version').textContent=v.version.replace(/\.0$/,'')}).catch(()=>{})</script>
 </body>
 </html>
