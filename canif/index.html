@@ -60,8 +60,8 @@ footer .ia{margin-left:auto}
 <div class="hero"><div class="wrap">
   <h1>El sonido de tu PC, canal por canal</h1>
   <p>Canif te deja bajar el juego sin bajar a tus amigos, mandar la música a otros auriculares y poner una app en tu micrófono. También comprime y convierte tus archivos.</p>
-  <a class="boton" href="Canif-Instalador.exe?v=1.13.0" download="Canif-Instalador.exe">Descargar para Windows</a>
-  <small>Versión <span id="version">1.13.0</span> para Windows 10 y 11 de 64 bits. Gratis, sin cuenta y sin anuncios.</small>
+  <a class="boton" href="Canif-Instalador.exe?v=1.14.0" download="Canif-Instalador.exe">Descargar para Windows</a>
+  <small>Versión <span id="version">1.11</span> para Windows 10 y 11 de 64 bits. Gratis, sin cuenta y sin anuncios.</small>
   <div class="canales" aria-hidden="true"><i style="--c:var(--maestro)"></i><i style="--c:var(--juego)"></i><i style="--c:var(--chat)"></i><i style="--c:var(--medios)"></i><i style="--c:var(--aux)"></i><i style="--c:var(--micro)"></i></div>
   <img class="captura" src="assets/mezclador.png" width="1112" height="666" alt="Mezclador de Canif con los canales Maestro, En juego, Chat, Medios, Aux y Micrófono">
 </div></div>
@@ -117,7 +117,7 @@ footer .ia{margin-left:auto}
       <article id="actualizar"><h3>Actualizar</h3>
         <p>Canif avisa cuando hay una versión nueva. También puedes buscarla con el engranaje, en «Buscar actualizaciones».</p></article>
       <article id="problemas"><h3>Problemas frecuentes</h3>
-        <p><strong>«No se puede ejecutar archivo en la carpeta temporal».</strong> Tu antivirus está analizando el instalador. Espera a que termine y ábrelo de nuevo. Si sigue igual, descarga <a href="Canif.exe?v=1.13.0" download="Canif.exe">Canif sin instalador</a>, guárdalo en una carpeta tuya y ábrelo desde ahí.</p>
+        <p><strong>«No se puede ejecutar archivo en la carpeta temporal».</strong> Tu antivirus está analizando el instalador. Espera a que termine y ábrelo de nuevo. Si sigue igual, descarga <a href="Canif.exe?v=1.14.0" download="Canif.exe">Canif sin instalador</a>, guárdalo en una carpeta tuya y ábrelo desde ahí.</p>
         <p><strong>No se oye nada.</strong> Revisa la salida de Maestro, su porcentaje y el volumen de Windows.</p>
         <p><strong>La salida cambia sola.</strong> Cierra otros mezcladores, como SteelSeries Sonar.</p>
         <p><strong>No me oyen en Discord.</strong> Comprueba que «Micro» esté activado y que Discord use «Canif - Micrófono».</p>
@@ -128,12 +128,8 @@ footer .ia{margin-left:auto}
 
 <section id="novedades"><div class="wrap">
   <h2>Novedades</h2>
-  <h3>1.13</h3>
-  <ul><li>Arreglado: las apps podían quedarse mudas al usar el ecualizador, la potencia o el audio espacial.</li><li>Al cerrar Canif, las apps recuperan su volumen y Windows vuelve a tu micrófono real.</li><li>Si Windows usa SteelSeries Sonar, Canif te avisa y no se pisan.</li></ul>
-  <h3>1.12</h3>
-  <ul><li>La potencia de volumen se nota también con el dispositivo a poco volumen.</li><li>Cada canal tiene su barra y, aparte, el porcentaje del dispositivo.</li><li>Todo se ve más grande y crece con la ventana.</li></ul>
   <h3>1.11</h3>
-  <ul><li>Ecualizador para Maestro, cada canal y el micrófono, con ajustes listos y los tuyos guardados.</li><li>Potencia de volumen, volumen inteligente y audio espacial.</li></ul>
+  <ul><li>Ecualizador para Maestro, cada canal y el micrófono, con potencia de volumen, volumen inteligente y audio espacial.</li><li>Cada canal tiene su barra y, aparte, el porcentaje del dispositivo.</li><li>Todo se ve más grande y crece con la ventana.</li><li>Al cerrar Canif, las apps recuperan su volumen y Windows vuelve a tu micrófono real.</li></ul>
   <h3>1.10</h3>
   <ul><li>Sección «Micrófono» para limpiar tu voz: supresión de ruido, puerta de ruido y volumen parejo.</li><li>«Probar mi voz» te graba 5 segundos y te deja oír cómo suenas.</li></ul>
   <h3>1.9</h3>
@@ -159,6 +155,6 @@ footer .ia{margin-left:auto}
 </div></section>
 
 <footer><div class="wrap"><span>Canif, un proyecto de Sunny. No tiene relación con SteelSeries, VB-Audio ni FFmpeg.</span><span class="ia">Creado con ayuda de inteligencia artificial</span></div></footer>
-<script>fetch('version.json').then(r=>r.json()).then(v=>{document.getElementById('version').textContent=v.version.replace(/\.0$/,'')}).catch(()=>{})</script>
+<script>fetch('version.json').then(r=>r.json()).then(v=>{document.getElementById('version').textContent=v.name}).catch(()=>{})</script>
 </body>
 </html>
